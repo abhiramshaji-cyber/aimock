@@ -1,5 +1,5 @@
 {
-  "lastScan": "2026-11-09",
+  "lastScan": "2026-12-15T13:07:40.443Z",
   "adopters": [
     {
       "repo": "12345ZXY2222/ttse",
@@ -67,7 +67,7 @@
         "package",
         "symbol"
       ],
-      "missedRuns": 0,
+      "missedRuns": 1,
       "firstSeen": "2026-11-09"
     },
     {
@@ -137,7 +137,7 @@
       "channels": [
         "container"
       ],
-      "missedRuns": 0,
+      "missedRuns": 1,
       "firstSeen": "2026-10-04"
     },
     {
@@ -158,7 +158,7 @@
       "channels": [
         "package"
       ],
-      "missedRuns": 0,
+      "missedRuns": 1,
       "firstSeen": "2026-11-09"
     },
     {
@@ -842,6 +842,22 @@
         "package"
       ],
       "missedRuns": 0
+    },
+    {
+      "repo": "cacheplane/angular-agent-framework",
+      "channels": [
+        "adopter-display"
+      ],
+      "missedRuns": 0,
+      "firstSeen": "2026-12-15T13:07:40.443Z"
+    },
+    {
+      "repo": "cacheplane/dawnai",
+      "channels": [
+        "adopter-display"
+      ],
+      "missedRuns": 0,
+      "firstSeen": "2026-12-15T13:07:40.443Z"
     },
     {
       "repo": "cacheplane/threadplane",
@@ -1607,7 +1623,7 @@
         "package",
         "symbol"
       ],
-      "missedRuns": 0,
+      "missedRuns": 1,
       "firstSeen": "2026-11-09"
     },
     {
@@ -1915,7 +1931,7 @@
         "npx",
         "package"
       ],
-      "missedRuns": 0,
+      "missedRuns": 1,
       "firstSeen": "2026-10-04"
     },
     {
@@ -2140,7 +2156,7 @@
       "channels": [
         "package"
       ],
-      "missedRuns": 0
+      "missedRuns": 1
     },
     {
       "repo": "karakeep-app/karakeep",
@@ -2660,7 +2676,7 @@
         "package",
         "symbol"
       ],
-      "missedRuns": 0,
+      "missedRuns": 1,
       "firstSeen": "2026-11-09"
     },
     {
@@ -2671,7 +2687,7 @@
         "package",
         "container"
       ],
-      "missedRuns": 0,
+      "missedRuns": 1,
       "firstSeen": "2026-11-09"
     },
     {
@@ -2773,7 +2789,7 @@
       "channels": [
         "symbol"
       ],
-      "missedRuns": 0,
+      "missedRuns": 1,
       "firstSeen": "2026-11-09"
     },
     {
@@ -2925,7 +2941,7 @@
       "channels": [
         "package"
       ],
-      "missedRuns": 0,
+      "missedRuns": 1,
       "firstSeen": "2026-11-09"
     },
     {
@@ -3408,7 +3424,7 @@
         "symbol",
         "npx"
       ],
-      "missedRuns": 0,
+      "missedRuns": 1,
       "firstSeen": "2026-11-09"
     },
     {
@@ -3429,7 +3445,7 @@
         "package",
         "symbol"
       ],
-      "missedRuns": 0
+      "missedRuns": 1
     },
     {
       "repo": "seek4coherence/Zoo-Code",
@@ -4009,7 +4025,7 @@
       "channels": [
         "container"
       ],
-      "missedRuns": 0,
+      "missedRuns": 1,
       "firstSeen": "2026-08-31"
     },
     {
@@ -4306,7 +4322,7 @@
       "channels": [
         "container"
       ],
-      "missedRuns": 0,
+      "missedRuns": 1,
       "firstSeen": "2026-11-09"
     },
     {
